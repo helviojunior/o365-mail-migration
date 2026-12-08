@@ -4,7 +4,7 @@ go 1.27.2
 
 require (
 	github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1
-	github.com/charmbracelet/glamour v1.0.0
+	github.com/charmbracelet/glamour v1.0.1
 	github.com/charmbracelet/log v1.0.0
 	github.com/glebarez/sqlite v1.11.0
 	github.com/pterm/pterm v0.12.84
